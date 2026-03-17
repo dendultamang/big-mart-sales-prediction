@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-02-18T03:51:05.648956",
+  "reference_samples": 5769,
+  "current_samples": 1237,
+  "threshold": 0.05,
+  "features": {
+    "Item_Identifier": {
+      "ks_statistic": 0.02034695238523634,
+      "p_value": 0.7837023316776481,
+      "drift_detected": false
+    },
+    "Item_Weight": {
+      "ks_statistic": 0.022639191743902578,
+      "p_value": 0.6634101633681592,
+      "drift_detected": false
+    },
+    "Item_Fat_Content": {
+      "ks_statistic": 0.0060719540072360105,
+      "p_value": 0.9999999999995614,
+      "drift_detected": false
+    },
+    "Item_Visibility": {
+      "ks_statistic": 0.027070789110195503,
+      "p_value": 0.4355148516844686,
+      "drift_detected": false
+    },
+    "Item_Type": {
+      "ks_statistic": 0.015383423205427274,
+      "p_value": 0.9659004012861971,
+      "drift_detected": false
+    },
+    "Item_MRP": {
+      "ks_statistic": 0.02178145870108585,
+      "p_value": 0.7093611801830491,
+      "drift_detected": false
+    },
+    "Outlet_Identifier": {
+      "ks_statistic": 0.02142833220739231,
+      "p_value": 0.7280562769882774,
+      "drift_detected": false
+    },
+    "Outlet_Size": {
+      "ks_statistic": 0.012806860967513344,
+      "p_value": 0.9953746464877448,
+      "drift_detected": false
+    },
+    "Outlet_Location_Type": {
+      "ks_statistic": 0.007619965267487013,
+      "p_value": 0.9999999769698585,
+      "drift_detected": false
+    },
+    "Outlet_Type": {
+      "ks_statistic": 0.008972916178840632,
+      "p_value": 0.9999954438108554,
+      "drift_detected": false
+    },
+    "Outlet_Age": {
+      "ks_statistic": 0.022004124573498166,
+      "p_value": 0.6974912945396639,
+      "drift_detected": false
+    },
+    "Price_Per_Unit_Visibility": {
+      "ks_statistic": 0.02306210275896889,
+      "p_value": 0.640640739866575,
+      "drift_detected": false
+    }
+  },
+  "drift_detected": false,
+  "drifted_features": []
+}
